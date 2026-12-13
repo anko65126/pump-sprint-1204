@@ -20,7 +20,7 @@ SOL = makefun_bot.LAMPORTS_PER_SOL
 STAKE = SOL * 7 // 100          # 0.07 SOL per coin
 MIN_BUY = SOL // 200            # 0.005 SOL floor for a meaningful fill
 DEMAND = SOL * 30 // 100        # 0.30 SOL of real reserves before buying
-MAX_COINS = 40
+MAX_COINS = 36
 MAX_SLIPPAGE_BPS = 10_000
 
 seen = {}      # mint -> slot first seen
