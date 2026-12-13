@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 import makefun_bot  # noqa: E402
 
 SOL = makefun_bot.LAMPORTS_PER_SOL
-STAKE = SOL * 8 // 100          # 0.08 SOL per coin
+STAKE = SOL * 7 // 100          # 0.07 SOL per coin
 MIN_BUY = SOL // 200            # 0.005 SOL floor for a meaningful fill
 DEMAND = SOL * 30 // 100        # 0.30 SOL of real reserves before buying
 MAX_COINS = 40
